@@ -9,6 +9,7 @@ You will need:
 1. Set up a new BLUETOOTH SERIAL PORT on the pc
 * Open Bluetooth Settings on the pc
 * go to COM ports
+
 ![](http://www.collideabq.com/wp-content/uploads/2016/04/BlueToothSettings.png)
 * Click on Add...
 * Select Incoming
@@ -25,9 +26,11 @@ You will need:
 3. Finalizing setup
 * Open the android app
 * go to settings
+
 ![](https://i.imgur.com/RubwrYA.png)
 * select send
 * set the settings as these
+
 ![](https://i.imgur.com/6An5vnN.png)
 * go back: in the devices list select your pc
 
