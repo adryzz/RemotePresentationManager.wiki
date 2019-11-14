@@ -17,7 +17,7 @@ You will need:
 2. Setup RemotePresentationManager
 * extract the .zip file
 * open the .exe
-![](https://imgur.com/a/BrjsKoX)
+![](https://imgur.com/gallery/8elXrlU)
 * Select the port set up in the previous section
 * click on connect
 * **Note that if the program freezes after doing this, you are doing OK. you can now go to the step 3**
