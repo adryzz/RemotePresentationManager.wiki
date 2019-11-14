@@ -34,4 +34,4 @@ You will need:
 ![](https://i.imgur.com/6An5vnN.png)
 * go back: in the devices list select your pc
 
-Now you can go to the Commands page
+Now you can go to the [Commands page](https://github.com/adryyyy/RemotePresentationManager/wiki/Commands)
