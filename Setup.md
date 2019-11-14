@@ -8,6 +8,16 @@ You will need:
 
 1. Set up a new BLUETOOTH SERIAL PORT on the pc
 * Open Bluetooth Settings on the pc
-
-go to COM ports
+* go to COM ports
 ![](http://www.collideabq.com/wp-content/uploads/2016/04/BlueToothSettings.png)
+* Click on Add...
+* Select Incoming
+* Click on Ok
+* Remember the port name: we are going to use it now
+2. Setup RemotePresentationManager
+* extract the .zip file
+* open the .exe
+![](https://imgur.com/a/BrjsKoX)
+* Select the port set up in the previous section
+* click on connect
+* **Note that if the program freezes after doing this, you are doing OK. you can now go to the step 3**
