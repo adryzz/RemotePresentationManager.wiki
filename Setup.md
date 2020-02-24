@@ -1,3 +1,6 @@
+This wiki is kinda outdated but i'm updating it. all the steps here are for v1.0, and the current one (now) is v3.0
+The setup part isn't that different but there are tons of new features.
+
 Ok
 You will need:
 
