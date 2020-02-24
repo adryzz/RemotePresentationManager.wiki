@@ -1,4 +1,4 @@
-List of all commands
+List of all commands (all commands are UPPERCASE. typing them using lowercase characters will not work)
 
 AT - Show connection info and version
 
