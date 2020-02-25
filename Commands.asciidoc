@@ -56,4 +56,6 @@ CMD <command> - Runs a command
 
 VCMD <command> - Runs a command in the hidden cmd window, returning the result (i's like a remote cmd)
 
-HOOK/UNHOOK - Blocks shortcuts\nSTARTUP - Setups Run at startup
+HOOK/UNHOOK - Blocks shortcuts
+
+STARTUP - Setups Run at startup
