@@ -1,6 +1,4 @@
-This wiki is kinda outdated but i'm updating it. all the steps here are for v1.0, and the current one (now) is v3.0
-The setup part isn't that different but there are tons of new features.
-
+Images are kinda outdated but will do the trick anyway.
 Ok
 You will need:
 
@@ -36,10 +34,10 @@ You will need:
 
 ![](https://i.imgur.com/6An5vnN.png)
 * go back: in the devices list select your pc
-* type the password when asked (default is `dbe6a4b729ff`
+* type the password when asked (default is `dbe6a4b729ff`)
 
 Now you can go to the [Commands page](https://github.com/adryyyy/RemotePresentationManager/wiki/Commands)
 
-4. (Optional) Setup the program so that runs at startup
-* Use the command `STARTUP`. it will do all by itself
-(if you want to disable this, go to the autostart folder and delete `RPM.bat`
+4. (Optional) Setup the program so that runs at startup on the same port where you are connected
+* Use the command `STARTUP`. It will do all by itself
+(if you want to disable this, go to the autostart folder and delete `RPM.bat`)
