@@ -12,6 +12,8 @@ CLOSE - Quits the program
 
 KEY <some text> - Types that text/Presses keys
 
+MOUSE X<number>Y<number> - Sets mouse position
+
 CLIP <some text> - Copies that text into the clipboard
 
 MUTE - Mutes volume
@@ -52,6 +54,6 @@ EXPLORER - Kills explorer.exe
 
 CMD <command> - Runs a command
 
-VCMD <command> - Runs a command in Hidden mode
+VCMD <command> - Runs a command in the hidden cmd window, returning the result (i's like a remote cmd)
 
 HOOK/UNHOOK - Blocks shortcuts\nSTARTUP - Setups Run at startup
