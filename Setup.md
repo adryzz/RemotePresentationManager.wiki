@@ -6,7 +6,7 @@ You will need:
 
 * A windows PC with at least Bluetooth 2
 * An Android phone associated with the pc
-* The latest release of [RemotePresentationManager](https://github.com/adryyyy/RemotePresentationManager/releases)
+* The latest release of [RemotePresentationManager](https://github.com/adryyyy/RemotePresentationManager/releases/latest)
 * A way to send serial bluetooth commands from the phone to the pc (i reccommend using [this app](https://play.google.com/store/apps/details?id=de.kai_morich.serial_bluetooth_terminal&hl=it))
 
 1. Set up a new BLUETOOTH SERIAL PORT on the pc
@@ -36,5 +36,10 @@ You will need:
 
 ![](https://i.imgur.com/6An5vnN.png)
 * go back: in the devices list select your pc
+* type the password when asked (default is `dbe6a4b729ff`
 
 Now you can go to the [Commands page](https://github.com/adryyyy/RemotePresentationManager/wiki/Commands)
+
+4. (Optional) Setup the program so that runs at startup
+* Use the command `STARTUP`. it will do all by itself
+(if you want to disable this, go to the autostart folder and delete `RPM.bat`
