@@ -1,0 +1,1 @@
+Ok so  the serial port profile (SPP) isn't enabled in IOS so :(
