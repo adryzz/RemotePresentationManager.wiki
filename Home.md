@@ -4,3 +4,7 @@ Let's start:
 Go to [Setup (Android)](https://github.com/adryyyy/RemotePresentationManager/wiki/Setup-(Android))
 
 Go to [Setup (IOS)](https://github.com/adryyyy/RemotePresentationManager/wiki/Setup-(IOS))
+
+Go to [Setup (Windows)](https://github.com/adryyyy/RemotePresentationManager/wiki/Setup-(Windows))
+
+For linux and mac the wiki does not exist so go watch the android part and adapt it.
