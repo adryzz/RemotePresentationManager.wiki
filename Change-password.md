@@ -1,4 +1,4 @@
-In order to change password, you **need** [this](https://github.com/adryzz/RPMPasswordSet) program (made by me).
+In order to change password, you **NEED** [this](https://github.com/adryzz/RPMPasswordSet) program (made by me).
 
 If you haven't already, open the program **on the pc you want to control**
 
