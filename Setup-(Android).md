@@ -26,14 +26,8 @@ You will need:
 * **Note that if the program freezes after doing this, you are doing OK. you can now go to the step 3**
 3. Finalizing setup
 * Open the android app
-* go to settings
 
-![](https://i.imgur.com/RubwrYA.png)
-* select send
-* set the settings as these
-
-![](https://i.imgur.com/6An5vnN.png)
-* go back: in the devices list select your pc
+* in the devices list select your pc
 * type the password when asked (default is `dbe6a4b729ff`)
 
 Now you can go to the [Commands page](https://github.com/adryyyy/RemotePresentationManager/wiki/Commands)
