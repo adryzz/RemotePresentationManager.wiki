@@ -20,6 +20,7 @@ You will need:
 * extract the .zip file
 * open the .exe
 
+Note: this image is outdated and needs to be re-uploaded
 ![](https://i.imgur.com/HxjfPKc.png)
 * Select the port set up in the previous section
 * click on connect
@@ -33,5 +34,5 @@ You will need:
 Now you can go to the [Commands page](https://github.com/adryyyy/RemotePresentationManager/wiki/Commands)
 
 4. (Optional) Setup the program so that runs at startup on the same port where you are connected
-* Use the command `STARTUP`. It will do all by itself
+* Use the command `STARTUP`. It will do everything by itself
 (if you want to disable this, go to the autostart folder and delete `RPM.bat`)
