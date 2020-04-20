@@ -10,7 +10,7 @@ List of all commands (all commands are UPPERCASE. typing them using lowercase ch
 
 `HIDE` - Hides the main window
 
-`CLOSE` - Quits the program    **NOTE: There is a bug in v4.2.0 that prevents the app from exiting. i'm woking on it**
+`CLOSE` - Quits the program    **NOTE: There is a known bug that affects v4.0-v4.2.0 that prevents the app from exiting. i'm woking on it**
 
 `KEY <some text>` - Types that text/Presses keys
 
