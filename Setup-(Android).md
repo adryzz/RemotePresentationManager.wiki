@@ -21,6 +21,7 @@ You will need:
 * open the .exe
 
 Note: this image is outdated and needs to be re-uploaded
+
 ![](https://i.imgur.com/HxjfPKc.png)
 * Select the port set up in the previous section
 * click on connect
