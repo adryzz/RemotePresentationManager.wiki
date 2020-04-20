@@ -46,7 +46,11 @@ List of all commands (all commands are UPPERCASE. typing them using lowercase ch
 
 `ROTATE <0-90-180-270>` - Rotates the screen
 
-`MSG <some text>` - Shows a message box
+`MSG <some text>` - Shows a message box and returns the button pressed
+
+`QMSG <some text>` - Shows a message box with question icon and two buttons (yes and no) and returns which button is being pressed
+
+`MSGLOOP` - Creates a loop of messageboxes
 
 `SHUTDOWN/REBOOT` - Shuts down/Reboots the system
 
