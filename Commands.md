@@ -2,6 +2,8 @@ List of all commands (all commands are UPPERCASE. typing them using lowercase ch
 
 `AT` - Show connection info and version
 
+`LOCK` - Re-locks the current session with the password
+
 `HELP` - Show this help
 
 `SHOW` - Shows the main window
