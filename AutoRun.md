@@ -1,0 +1,2 @@
+In order to autorun RPM at startup, just send the `STARTUP` command.
+It will run automatically with the COM port that you were using when you sent the command and without the window. Make sure that the BT dongle is plugged in otherwise you will get an error.
