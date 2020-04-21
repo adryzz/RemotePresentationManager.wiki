@@ -27,6 +27,7 @@ Since the goal of this program is that it can be controlled by an Android phone 
 4. Go to "COM Ports" as shown in this image
 
 ![](http://www.collideabq.com/wp-content/uploads/2016/04/BlueToothSettings.png)
+
 5. Click on "Add"
 6. Select "Incoming connection"
 7. Click "Apply" or "OK"
