@@ -53,11 +53,12 @@ You should see a window like this
 
 1. Open Serial Bluetooth Terminal.
 
-* in the devices list select your pc
-* type the password when asked (default is `dbe6a4b729ff`)
+2. Open the sidebar on the left and click on "Devices"
 
-Now you can go to the [Commands page](https://github.com/adryyyy/RemotePresentationManager/wiki/Commands)
+3. Click on the PC's name (If you don't find it, make sure the devices are paired)
 
-4. (Optional) Setup the program so that runs at startup on the same port where you are connected
-* Use the command `STARTUP`. It will do everything by itself
-(if you want to disable this, go to the autostart folder and delete `RPM.bat`)
+4. You should now see a password prompt. Type `dbe6a4b729ff` and press ENTER. (If you don't see it, click on the icon near the "Terminal" text)
+
+You are now good to go!
+
+Now you can go to the [Commands page](https://github.com/adryyyy/RemotePresentationManager/wiki/Commands) and learn what each command does!
