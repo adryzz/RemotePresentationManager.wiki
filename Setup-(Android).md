@@ -1,15 +1,21 @@
-Images are kinda outdated but will do the trick anyway.
-Ok
-You will need:
+# Setup (Android)
+Since the goal of this program is that it can be controlled by an Android phone via Bluetooth, this wiki page will be **always** up to date
+## What you will need
+1. An Android phone with at least **Android 5.0** and **Bluetooth SPP** (Serial Port Profile) **enabled**. Most Android phones meet these requirements so it should not be a problem.
 
-* A windows PC with at least Bluetooth 2
-* An Android phone associated with the pc
-* The latest release of [RemotePresentationManager](https://github.com/adryyyy/RemotePresentationManager/releases/latest)
-* A way to send serial bluetooth commands from the phone to the pc (i reccommend using [this app](https://play.google.com/store/apps/details?id=de.kai_morich.serial_bluetooth_terminal&hl=it))
+[**IMPORTANT NOTICE IF YOU USE AN OLDER VERSION OF ANDROID**](https://github.com/adryzz/RemotePresentationManager/wiki/Android-notice)
 
-1. Set up a new BLUETOOTH SERIAL PORT on the pc
-* Open Bluetooth Settings on the pc
-* go to COM ports
+**This software was specifically made to include old versions of Android as well so it _might_ work. I won't provide specific help for those versions.**
+
+2. A Windows PC with **.NET Framework 4.7** installed. This will be our server, and this is the machine **we want to control**. A Windows version below 7 **might** work but i won't provide bugfixes for older Windows versions.
+
+
+
+
+
+
+
+
 
 ![](http://www.collideabq.com/wp-content/uploads/2016/04/BlueToothSettings.png)
 * Click on Add...
