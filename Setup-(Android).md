@@ -1,11 +1,11 @@
 # Setup (Android)
 Since the goal of this program is that it can be controlled by an Android phone via Bluetooth, this wiki page will be **always** up to date
 ## What you will need
-1. An Android phone with at least **Android 5.0** and **Bluetooth SPP** (Serial Port Profile) **enabled**. Most Android phones meet these requirements so it should not be a problem.
+1. An **Android device** with at least **Android 5.0** and **Bluetooth SPP** (Serial Port Profile) **enabled**. Most Android phones meet these requirements so it should not be a problem.
 
-2. A Windows PC with **.NET Framework 4.7** installed. This will be our server, and this is the machine **we want to control**. A Windows version below 7 **might** work but i won't provide bugfixes for older Windows versions.
+2. A **Windows PC** with **.NET Framework 4.7** installed. This will be our server, and this is the machine **we want to control**. A Windows version below 7 **might** work but i won't provide bugfixes for older Windows versions.
 
-3. A Bluetooth adapter for the PC (Yes, built-in adapters work as long as they aren't broken.
+3. A **Bluetooth adapter** for the PC (Yes, built-in adapters work as long as they aren't broken.
 
       If you don't have one or yours is broken, you can get a dongle for cheap on Amazon or any other store.)
 
@@ -21,14 +21,18 @@ Since the goal of this program is that it can be controlled by an Android phone 
 
  **Same advice goes for Windows versions as well**
 ## 1 - Setting up the Windows PC
+1. Connect the dongle to the PC
+2. Open up the Bluetooth settings and pair the Android phone to the PC.
+3. Go to "Other bluetooth settings" on Windows 10 (on Win7 and 8 you can find them by right clicking the BT icon)
+4. Go to "COM Ports" as shown in this image
+
 ![](http://www.collideabq.com/wp-content/uploads/2016/04/BlueToothSettings.png)
-* Click on Add...
-* Select Incoming
-* Click on Ok
-* Remember the port name: we are going to use it now
-2. Setup RemotePresentationManager
-* extract the .zip file
-* open the .exe
+5. Click on "Add"
+6. Select "Incoming connection"
+7. Click "Apply" or "OK"
+8. Take note of the COM port name. (COM1, COM2...) We will need it soon!
+You're done! This process needs to be done only one time.
+# 2 - Setup RemotePresentationManager
 
 Note: this image is outdated and needs to be re-uploaded
 
