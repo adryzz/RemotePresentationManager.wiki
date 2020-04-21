@@ -1,4 +1,4 @@
-Welcome to the RemotePresentationManager wiki!
+# Welcome to the RemotePresentationManager wiki!
 Let's start:
 
 Go to [Setup (Android)](https://github.com/adryyyy/RemotePresentationManager/wiki/Setup-(Android))
