@@ -3,18 +3,24 @@ Since the goal of this program is that it can be controlled by an Android phone 
 ## What you will need
 1. An Android phone with at least **Android 5.0** and **Bluetooth SPP** (Serial Port Profile) **enabled**. Most Android phones meet these requirements so it should not be a problem.
 
-[**IMPORTANT NOTICE IF YOU USE AN OLDER VERSION OF ANDROID**](https://github.com/adryzz/RemotePresentationManager/wiki/Android-notice)
-
 2. A Windows PC with **.NET Framework 4.7** installed. This will be our server, and this is the machine **we want to control**. A Windows version below 7 **might** work but i won't provide bugfixes for older Windows versions.
 
+3. A Bluetooth adapter for the PC (Yes, built-in adapters work as long as they aren't broken.
 
+      If you don't have one or yours is broken, you can get a dongle for cheap on Amazon or any other store.)
 
+      It is reccommended to use an adapter that supports **at least Bluetooth 2.0**. I debug this program on a 2$ Bluetooth 2.0 dongle from China so You should be good to go.
 
+      Having a newer Bluetooth version (on both the PC and on the Android device) means faster transmission and a more stable connection.
 
+4. [The latest version of RemotePresentationManager](https://github.com/adryzz/RemotePresentationManager/releases/latest) (at the moment of writing it is v4.2.0) It works on both x86 and x64 platforms although it is compiled for x86.
 
+      If you want it compiled specifically for x64, [compile it yourself](https://github.com/adryzz/RemotePresentationManager/wiki/Compiling), the source code is right [here](https://github.com/adryzz/RemotePresentationManager)
 
+[**IMPORTANT NOTICE IF YOU USE AN OLDER VERSION OF ANDROID**](https://github.com/adryzz/RemotePresentationManager/wiki/Android-notice)
 
-
+ **Same advice goes for Windows versions as well**
+## 1 - Setting up the Windows PC
 ![](http://www.collideabq.com/wp-content/uploads/2016/04/BlueToothSettings.png)
 * Click on Add...
 * Select Incoming
