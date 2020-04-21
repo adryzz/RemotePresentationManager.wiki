@@ -17,6 +17,8 @@ Since the goal of this program is that it can be controlled by an Android phone 
 
       If you want it compiled specifically for x64, [compile it yourself](https://github.com/adryzz/RemotePresentationManager/wiki/Compiling), the source code is right [here](https://github.com/adryzz/RemotePresentationManager)
 
+5. [Serial Bluetooth Terminal](https://play.google.com/store/apps/details?id=de.kai_morich.serial_bluetooth_terminal) installed onto the Android device. I'm working on an app specifically made for this, just give me some time.
+
 [**IMPORTANT NOTICE IF YOU USE AN OLDER VERSION OF ANDROID**](https://github.com/adryzz/RemotePresentationManager/wiki/Android-notice)
 
  **Same advice goes for Windows versions as well**
@@ -32,17 +34,24 @@ Since the goal of this program is that it can be controlled by an Android phone 
 6. Select "Incoming connection"
 7. Click "Apply" or "OK"
 8. Take note of the COM port name. (COM1, COM2...) We will need it soon!
-You're done! This process needs to be done only one time.
-# 2 - Setup RemotePresentationManager
 
-Note: this image is outdated and needs to be re-uploaded
+Step 1 is complete! This process needs to be done only **one** time.
+# 2 - Setup RemotePresentationManager
+Section 2 needs to be done **each time you reboot the PC** If you want to avoid doing this over and over again, follow [these steps](https://github.com/adryzz/RemotePresentationManager/wiki/AutoRun)
+
+1. Open `RemotePresentationManager.exe`. **IT WILL NEVER EVER ASK FOR ADMINISTRATOR PERMISSIONS**
+
+You should see a window like this
 
 ![](https://i.imgur.com/HxjfPKc.png)
-* Select the port set up in the previous section
-* click on connect
-* **Note that if the program freezes after doing this, you are doing OK. you can now go to the step 3**
-3. Finalizing setup
-* Open the android app
+
+2. Click on "Select a COM port" and pick the COM port set up in section 2. If you don't see any, return to section 2.
+
+3. Click on "Connect". The program should freeze. if it doesn't, check your serial port and restart the program
+
+# 3 - Setting up the Android device
+
+1. Open Serial Bluetooth Terminal.
 
 * in the devices list select your pc
 * type the password when asked (default is `dbe6a4b729ff`)
