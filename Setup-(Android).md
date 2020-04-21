@@ -5,8 +5,6 @@ Since the goal of this program is that it can be controlled by an Android phone 
 
 [**IMPORTANT NOTICE IF YOU USE AN OLDER VERSION OF ANDROID**](https://github.com/adryzz/RemotePresentationManager/wiki/Android-notice)
 
-**This software was specifically made to include old versions of Android as well so it _might_ work. I won't provide specific help for those versions.**
-
 2. A Windows PC with **.NET Framework 4.7** installed. This will be our server, and this is the machine **we want to control**. A Windows version below 7 **might** work but i won't provide bugfixes for older Windows versions.
 
 
