@@ -3,7 +3,7 @@ Since the goal of this program is that it can be controlled by an Android phone 
 ## What you will need
 1. An **Android device** with at least **Android 5.0** and **Bluetooth SPP** (Serial Port Profile) **enabled**. Most Android phones meet these requirements so it should not be a problem.
 
-2. A **Windows PC** with **.NET Framework 4.7** installed. This will be our server, and this is the machine **we want to control**. A Windows version below 7 **might** work but i won't provide bugfixes for older Windows versions.
+2. A **Windows PC** with [**.NET Framework 4.7**](https://dotnet.microsoft.com/download/dotnet-framework/net472) installed. This will be our server, and this is the machine **we want to control**. A Windows version below 7 **might** work but i won't provide bugfixes for older Windows versions.
 
 3. A **Bluetooth adapter** for the PC (Yes, built-in adapters work as long as they aren't broken.
 
