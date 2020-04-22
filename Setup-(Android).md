@@ -45,7 +45,7 @@ You should see a window like this
 
 ![](https://i.imgur.com/HxjfPKc.png)
 
-2. Click on "Select a COM port" and pick the COM port set up in section 2. If you don't see any, return to section 2.
+2. Click on "Select a COM port" and pick the COM port set up in section 1. If you don't see any, return to section 1.
 
 3. Click on "Connect". The program should freeze. if it doesn't, check your serial port and restart the program
 
@@ -62,3 +62,5 @@ You should see a window like this
 You are now good to go!
 
 Now you can go to the [Commands page](https://github.com/adryyyy/RemotePresentationManager/wiki/Commands) and learn what each command does!
+
+If you want to change the password, there is a [wiki page](https://github.com/adryzz/RemotePresentationManager/wiki/Change-password) just about that.
