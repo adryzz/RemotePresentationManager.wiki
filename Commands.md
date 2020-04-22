@@ -10,7 +10,7 @@ List of all commands (all commands are UPPERCASE. typing them using lowercase ch
 
 `HIDE` - Hides the main window
 
-`CLOSE` - Quits the program    **NOTE: There is a known bug that affects v4.0-v4.2.0 that prevents the app from exiting. i'm woking on it**
+`CLOSE` - Quits the program    **NOTE: There is a known bug that affects v4.0-v4.2.0 that prevents the app from exiting. At the moment it is fixed but you have to wait v4.3.0 in order to have a pre-compiled version**
 
 `KEY <some text>` - Types that text/Presses keys
 
@@ -32,7 +32,7 @@ List of all commands (all commands are UPPERCASE. typing them using lowercase ch
 
 `IMG <path of an image>` - Draws the image
 
-`URLIMAGE <url>` - Draws an image on the Internet (experimental)
+`URLIMAGE <url>` - Draws an image on the Internet (experimental) At the moment it does not work. If you have a fix, please let me know by starting a pull request. Using this command in this state will crash the application!
 
 `PLAYSOUND <path of a sound file>` - Plays the sound file
 
